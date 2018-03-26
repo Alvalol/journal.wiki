@@ -1,0 +1,23 @@
+This page acts as a general journal for my design process, learning and random thoughts about game design. It's (hopefully) a mess.
+
+
+##  2018-03-26
+It's one of those rare occasions in which I wake up before 10AM. It's also one of those rare occasions in which I've been convinced to put things into words. Doing so has become pretty difficult, specially when I've been trying to communicate ideas without them through this mysterious thing they call game design. 
+
+A page full of drawings of doors inspired me to start this process. Seeing all the variations of that one object made me think about the value of leaving a trace. Of leaving behind something tangible, as I move forward with a project, as I abandon ideas, as they morph and take a life of their own. I thought that maybe, this little journal would be a good thing to come back to, from time to time. For clarity. To see how my own ideas and desires change as they go.
+
+### + **YES NO**
+I finally started using puzzlescript. It's not only a ton of fun, but it's pretty easy to use. I suspected this for a while, but never really got into it. I thought I wouldn't be able to twist its simple commands to come up with a design that would stimulate me enough. But I sort of did.
+
+I've been wanting to make a puzzle game for so long. To me, they feel like the most direct sort of conversation you can have with a designer. The best kind, to me, are the ones that use rules instead of words. The ones that twist and bend expectations, revealing the complexity behind the simplest systems. 
+
+As I lack experience making puzzles, I started with a simple Sokoban. This wasn't satisfactory enough, of course. So I had to go against the rules, quite literally.  Say, you can push a box, but not move away from it if you're next to it? What if a box can follow you, but you cannot ever move towards it? What if instead of pushing the boxes towards the objects to win, you have to do anything but that?
+
+It certainly creates confusion. And for now, it seems like the biggest design problem in YES NO. How do I communicate with the players that they have to let go of what they know about box-pushing games and do exactly the opposite? How do I tell them : this is the mistake you made, it's fine, now don't do it again?
+
+Will YES and NO suffice?
+
+
+
+--
+I haven't written in so long.
