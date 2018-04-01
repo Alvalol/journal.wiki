@@ -22,7 +22,7 @@ Will YES and NO suffice?
 --
 I haven't written in so long.
 
-##2018-04-01
+## 2018-04-01
 
 I started a thread about **YES NO** on [Tigsource](https://forums.tigsource.com/index.php?topic=64420), which cleared up a lot of things about the game and its issues. I find it very difficult to make a game about strange rules and exploring them, while making for a pleasant experience that isn't too confusing for the player. 
 
