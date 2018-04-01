@@ -21,3 +21,12 @@ Will YES and NO suffice?
 
 --
 I haven't written in so long.
+
+##2018-04-01
+
+I started a thread about **YES NO** on [Tigsource](https://forums.tigsource.com/index.php?topic=64420), which cleared up a lot of things about the game and its issues. I find it very difficult to make a game about strange rules and exploring them, while making for a pleasant experience that isn't too confusing for the player. 
+
+The thread also allowed me to see a bunch of problems on how I approached puzzle design. These problems are deeply related to what I want to make the game about. I'm trying to make levels that communicate rules, but it seems like they make for levels that are too easy or repetitive. I'm wondering if the solution is to make levels that contain more phases : discovery, experimentation, testing and challenge. Maybe the YES NO structure isn't working out and that's what makes the whole thing frustrating and confusing.
+
+I'm currently writing this to avoid doing some real work on the project. I'm failing to see the potential and reworking it from the ground up doesn't seem fun. We'll see how it goes.
+
