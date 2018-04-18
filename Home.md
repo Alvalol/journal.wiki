@@ -30,3 +30,17 @@ The thread also allowed me to see a bunch of problems on how I approached puzzle
 
 I'm currently writing this to avoid doing some real work on the project. I'm failing to see the potential and reworking it from the ground up doesn't seem fun. We'll see how it goes.
 
+## 2018-04-18
+
+Time to breath. I'm happy I'm finding time to focus and write these words. I've been working really hard on FLOP (flopmlt.ca), an experimental games collective I'm a part of. Tons of fun stuff coming up, but also a bunch of boring stuff I gotta deal with to get exhibits going. 
+
+I haven't touched YES NO. I think the idea is flawed at its core. I wonder if I took away everything that makes SOKOBAN a flexible and beautiful game, and made it into a linear an annoying thing. In any case, working on it allowed me to see the potential of puzzlescript and how fast I can make things with it. As a matter of fact, I made a super quick prototype in two hours for a job interview with it, called Sticky Caveman (https://alvarop.itch.io/sticky-caveman). Not really a game I'm particularly proud of, it's actually sort of basic and boring, but still, it was quick and it works.
+
+I've been playing around with the kinect and scanning myself around my apartment. I think there is a lot of expressive potential there. Sculptures, statues, etc. How can I use them to make something interesting gameplay-wise? How can I use the kinect itself to make something interesting? Unsure. But I'll keep playing around.
+
+I wish I had more times to make games. I am spending a lot of time trying to get FLOP's games out there (which includes mine, obviously), but I wish I could just sit down and do some work.
+
+There's also social life. Which is a good thing.
+
+Writing on this thing is becoming much easier.
+
