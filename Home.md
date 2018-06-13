@@ -1,5 +1,16 @@
 This page acts as a general journal for my design process, learning and random thoughts about game design. It's (hopefully) a mess.
 
+## 2018-06-13
+
+
+#RUINS.
+
+#So is this.
+
+#ROOFTOP ARCADE.
+
+#YES NO.
+I
 
 ##  2018-03-26
 It's one of those rare occasions in which I wake up before 10AM. It's also one of those rare occasions in which I've been convinced to put things into words. Doing so has become pretty difficult, specially when I've been trying to communicate ideas without them through this mysterious thing they call game design. 
