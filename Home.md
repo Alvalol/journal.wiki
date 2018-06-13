@@ -2,15 +2,23 @@ This page acts as a general journal for my design process, learning and random t
 
 ## 2018-06-13
 
+### +RUINS.
+I continued my exploration of rom hacking a few weeks ago. I took out all the enemies from Zelda, Mario and Metroid. The exercise was super tedious and a lot of work. The tools I found on rom hacking websites were really good, but a bit antiquated (resolution-wise, for example). A lot of clicking and repetition.
 
-#RUINS.
+There were however a few design decisions, specially in Zelda and Metroid, when it comes to progression, closed doors, triggers, etc. In Zelda for instance, there are enemies that drop keys. Taking them out would make some rooms unavailable to the player. I simply decided I would open up all dungeons and locations in the overworld. There are no more triggers or items needed (or available). I left all items available in Metroid, as they seemed more important to overall progression in relation to the level design and how the player can move around in the game.  Taking all the enemies out did not affect progression in a significant way, as none of them drop any key items (that I'm aware of). Zebes ended up remaining a very hostile location without the enemies. Lava, traps, spikes, etc. I didn't want to do any sort of intervention in the environment themselves, so what remains is still a challenging game. Mario is the least interesting intervention in my opinion. The levels are so familiar to me that I can almost see ghosts of the enemies. They didn't seem that essential to the level design, which is already very well thought out and challenging in itself.
 
-#So is this.
+### So is this.
+I've always liked "So is this" by Michael Snow. I think it's a super clever movie, that asks a lot of questions about film, form and literature as well. Essentially, it's a movie that shows one word at a time in the screen, but plays with size, duration, expectations, etc. I always wondered if it could be translated into a simple game in which the player had to click a word to progress. I played around with this idea and while I don't think it translated very well into a game, it became its own thing. I showed the game at a FLOP meetup yesterday and people reacted to it. Some people found it unbearable and boring (which is fair, I do too), but at least it sparked some sort of discussion. The questions people asked ("Why?") allowed me to think about the process and what I'm trying to achieve by reducing and simplifying games to such an extent.
 
-#ROOFTOP ARCADE.
+### ROOFTOP ARCADE
+Although I got very sick this month, I managed to help with the organisation of this event at Millieux (Concordia). Visitors loved it, and the game I made (Gargoyles, a sort of installation that uses the kinect to scan people and incorporate them into the game world) worked well enough. 
+
+I'm tired of organising events though, I just want to make games.
 
 #YES NO.
-I
+I got really bored of this idea. It's frustrating and it doesn't have as much potential as I thought. There must be a better way to explore and express cryptic rules in an engaging way. I'm still very interested in making a puzzle-game. I just don't have a very clear idea yet.
+
+And that is it.
 
 ##  2018-03-26
 It's one of those rare occasions in which I wake up before 10AM. It's also one of those rare occasions in which I've been convinced to put things into words. Doing so has become pretty difficult, specially when I've been trying to communicate ideas without them through this mysterious thing they call game design. 
