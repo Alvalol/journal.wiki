@@ -63,3 +63,15 @@ I'm tired of organising events though, I just want to make games.
 I got really bored of this idea. It's frustrating and it doesn't have as much potential as I thought. There must be a better way to explore and express cryptic rules in an engaging way. I'm still very interested in making a puzzle-game. I just don't have a very clear idea yet.
 
 And that is it.
+
+## 2019-02-01
+
+### Work
+
+Started a job as a level designer last year. Maybe 6 months ago. Been learning quite a lot, became much more methodical in my work. It has had a great positive impact in how I approach development on my personal projects. It has also made it much harder to work on personal things : there's just less time. The time investment in work has been somewhat worth it though. Still thinking about what I'm going to do once I deliver my current project.
+
+### ROGUELIKE with Phil (pgrenon)
+
+While I love my dayjob, it doesn't fulfill me creatively as much as I would like. So, this project is a life saver. We're experimenting, playing around, failing a lot. And it makes me feel like a better programmer. The constant back-and-forth with Phil is super motivating. The stuff he comes up with and delivers motivates me to follow in his steps. And I think I have the same effect on his work.
+
+We'll see where this goes. It's my first foray into emergent gameplay. We don't have much of a solid design yet, just one core mechanic : mutations.  
