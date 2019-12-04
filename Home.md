@@ -79,7 +79,7 @@ We'll see where this goes. It's my first foray into emergent gameplay. We don't 
 ## 2019-12-04
 
 
-###Website
+### Website
 
 Getting back to this journaling thing. Just finished a first pass on the update of my website. It's been a pain, I should have kept track of things as I went, but I never did. It gave me a new perspective on my work, the volume and recurrences. I'm quite happy with how it's turning out, there's a lot to see, watch and play.
 
