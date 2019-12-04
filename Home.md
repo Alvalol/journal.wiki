@@ -75,3 +75,11 @@ Started a job as a level designer last year. Maybe 6 months ago. Been learning q
 While I love my dayjob, it doesn't fulfill me creatively as much as I would like. So, this project is a life saver. We're experimenting, playing around, failing a lot. And it makes me feel like a better programmer. The constant back-and-forth with Phil is super motivating. The stuff he comes up with and delivers motivates me to follow in his steps. And I think I have the same effect on his work.
 
 We'll see where this goes. It's my first foray into emergent gameplay. We don't have much of a solid design yet, just one core mechanic : mutations.  
+
+## 2019-12-04
+
+###Website
+Getting back to this journaling thing. Just finished a first pass on the update of my website. It's been a pain, I should have kept track of things as I went, but I never did. It gave me a new perspective on my work, the volume and recurrences. I'm quite happy with how it's turning out, there's a lot to see, watch and play.
+
+### Mirrors, or now : *espejismos*
+This project is coming along just fine. I cut out all things that would make it into a colossal effort and I'm happy that I can see a finish-line for it. The design space is huge. New opportunities show up daily, even by mistake. I hope I'll get it to a demo state soon, so I can show it around and iron out some kinks. 
