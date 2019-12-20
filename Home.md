@@ -85,3 +85,12 @@ Getting back to this journaling thing. Just finished a first pass on the update 
 
 ### Mirrors, or now : *espejismos*
 This project is coming along just fine. I cut out all things that would make it into a colossal effort and I'm happy that I can see a finish-line for it. The design space is huge. New opportunities show up daily, even by mistake. I hope I'll get it to a demo state soon, so I can show it around and iron out some kinks. 
+
+## 2019-12-19 
+
+### été
+
+I got hired to work on été (I'm doing game design and level design on it, https://twitter.com/ete_dev).
+It's beautiful, it takes place in Montreal and I'm confident it will be an amazing game. Glad to be a part of it.
+
+*espejismos* is gonna take a step back, I guess. I showed it to Neha Patel, who will be doing sound for it. I hope I'll find time to work on it here and there. If not, it'll have to wait at least a year. We'll see how that goes.
