@@ -94,3 +94,8 @@ I got hired to work on été (I'm doing game design and level design on it, http
 It's beautiful, it takes place in Montreal and I'm confident it will be an amazing game. Glad to be a part of it.
 
 *espejismos* is gonna take a step back, I guess. I showed it to Neha Patel, who will be doing sound for it. I hope I'll find time to work on it here and there. If not, it'll have to wait at least a year. We'll see how that goes.
+
+## 2022-03-22
+
+Quit Impossible last november. Left the game in a very good state and I'm super proud of the work I did on it. Most likely the most important work I've done so far - hopefully not the most important I'll ever do, I want to do more! Back on espejismos, and other prototypes. It did wait for at least a year. It waited for two.
+
